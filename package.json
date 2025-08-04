@@ -1,0 +1,43 @@
+{
+  "name": "snake-game",
+  "version": "1.0.0",
+  "description": "A beautiful web-based Snake game built with HTML5 Canvas, Bootstrap, and JavaScript",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000",
+    "serve": "python -m http.server 8000"
+  },
+  "keywords": [
+    "snake",
+    "game",
+    "html5",
+    "canvas",
+    "javascript",
+    "bootstrap",
+    "font-awesome",
+    "vazir-font",
+    "persian",
+    "web-game"
+  ],
+  "author": "Snake Game Developer",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/snake-game.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/snake-game/issues"
+  },
+  "homepage": "https://github.com/yourusername/snake-game#readme",
+  "devDependencies": {},
+  "dependencies": {},
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+} 
